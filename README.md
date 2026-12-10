@@ -15,7 +15,7 @@ Tecnologie: Python (GeoPandas, OSMnx, pvlib, DuckDB), MapLibre GL, deck.gl, Apac
 
 ## Il mio ruolo
 
-Ho partecipato all'organizzazione, alla realizzazione e alla verifica del progetto. In particolare ho curato l'interfaccia e la demo (MapLibre GL, deck.gl), la pubblicazione dei dati sulla piattaforma GAIA (Apache Superset) e la preparazione dei dati, e ho contribuito al pitch finale.
+Ho partecipato all'organizzazione, alla realizzazione e alla verifica del progetto. In particolare ho curato la demo, la pubblicazione dei dati sulla piattaforma GAIA (Apache Superset) e la preparazione dei dati, e ho contribuito al pitch finale.
 
 ---
 
