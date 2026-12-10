@@ -1,6 +1,8 @@
 # Friskura · cammina all'ombra, pianta dove serve
 
-🥇 **Progetto vincitore del GAIA Appathon 2026** (GAIA Projects, Catania) · Trinacria Innovation Group, team di 4 persone dell'ITS Academy Steve Jobs.
+🥇 **Progetto vincitore del GAIA Appathon 2026** (Catania, 9 dicembre 2026): 1° classificato, premio di 5.000 € · Trinacria Innovation Group, team di 4 persone dell'ITS Academy Steve Jobs.
+
+![Assegno del 1° premio al GAIA Appathon 2026](img/premio_gaia_appathon_2026.jpg)
 
 Friskura è un navigatore pedonale per il centro storico di Catania che porta all'ombra, e uno strumento che indica al Comune dove piantare alberi e mettere ripari per fare più ombra a più persone.
 
