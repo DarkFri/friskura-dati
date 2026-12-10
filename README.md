@@ -1,6 +1,6 @@
 # Friskura · cammina all'ombra, pianta dove serve
 
-🥇 **Progetto vincitore del GAIA Appathon 2026** (Catania, 9 dicembre 2026): 1° classificato, premio di 5.000 € · Trinacria Innovation Group, team di 4 persone dell'ITS Academy Steve Jobs.
+🥇 **Progetto vincitore del GAIA Appathon 2026** (Catania, 9 dicembre 2026): 1° classificato, premio di 5.000 € · Trinacria Innovation Group (ITS Academy Steve Jobs): Domenico Milone, Francesco Infarinato, Mirko Parisi, Flavio Russo.
 
 ![Assegno del 1° premio al GAIA Appathon 2026](img/premio_gaia_appathon_2026.jpg)
 
