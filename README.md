@@ -1,4 +1,23 @@
-# Friskura · dati per GAIA
+# Friskura · cammina all'ombra, pianta dove serve
+
+🥇 **Progetto vincitore del GAIA Appathon 2026** (GAIA Projects, Catania) · Trinacria Innovation Group, team di 4 persone dell'ITS Academy Steve Jobs.
+
+Friskura è un navigatore pedonale per il centro storico di Catania che porta all'ombra, e uno strumento che indica al Comune dove piantare alberi e mettere ripari per fare più ombra a più persone.
+
+- Calcola dove cade l'ombra, strada per strada e ogni 15 minuti, dalla posizione del sole, dall'altezza di 4.582 edifici e da 1.056 alberi esistenti.
+- Per chi cammina propone fino a tre percorsi: il più breve, uno bilanciato e il più all'ombra.
+- Per il Comune indica le strade con tanta gente a piedi e poco riparo nelle ore calde, e simula l'effetto di nuovi alberi: con 50 alberi scelti dal motore i tragitti casa → metro all'ombra alle 13 passano da 1 a 15 su 176; con 50 alberi a caso resta 1.
+- Le ombre calcolate sono verificate con le immagini del satellite Sentinel-2.
+
+Tecnologie: Python (GeoPandas, OSMnx, pvlib, DuckDB), MapLibre GL, deck.gl, Apache Superset.
+
+## Il mio ruolo
+
+Ho partecipato all'organizzazione, alla realizzazione e alla verifica del progetto. In particolare ho curato l'interfaccia e la demo (MapLibre GL, deck.gl), la pubblicazione dei dati sulla piattaforma GAIA (Apache Superset) e la preparazione dei dati, e ho contribuito al pitch finale.
+
+---
+
+## I dati in questo repository
 
 Risultati del motore Friskura (Trinacria Innovation Group, GAIA Appathon 2026) per il centro storico di Catania, giorno di riferimento 21 luglio 2026. I file sono in JSON, ognuno è una lista di record, e servono all'importazione in Superset su GAIA.
 
